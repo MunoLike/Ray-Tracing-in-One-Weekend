@@ -19,6 +19,8 @@
                 "-fno-omit-frame-pointer",
                 "-Wall",
                 "-Wextra",
+                "-Wconversion",
+                "-pedantic",
                 "${file}",
                 "-o",
                 "${fileDirname}/a.out"
