@@ -11,7 +11,7 @@
             "request": "launch",
             "program": "${fileDirname}/a.out",
             "args": [
-
+                ">", "output.ppm"
             ],
             "stopAtEntry": false,
             "cwd": "${fileDirname}",
