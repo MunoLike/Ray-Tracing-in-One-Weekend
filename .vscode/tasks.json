@@ -14,7 +14,7 @@
                 "-I",
                 "${workspaceFolder}/ac-library/",
                 "-std=c++2b",
-                "-O0",
+                "-O3",
                 "-fsanitize=address,undefined",
                 "-fno-omit-frame-pointer",
                 "-Wall",
