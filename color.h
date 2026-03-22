@@ -10,9 +10,9 @@ void write_color(std::ostream& out, const color& pixel_color) {
     auto g = pixel_color.y();
     auto b = pixel_color.z();
 
-    int rbyte = int(255.999 * r);
-    int gbyte = int(255.999 * g);
-    int bbyte = int(255.999 * b);
+    int rbyte = int(255.999 * std::clamp(r, 0.0, 0.999));
+    int gbyte = int(255.999 * std::clamp(g, 0.0, 0.999));
+    int bbyte = int(255.999 * std::clamp(b, 0.0, 0.999));
 
     out << rbyte << ' ' << gbyte << ' ' << bbyte << '\n';
 }
